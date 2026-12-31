@@ -34,18 +34,23 @@
     },
     {
       "path": "README.md",
-      "sha256": "160aebc34e4dfdaa07b2e2c4a72ad4f2ed9f1770d7971002e8273b29020bd03b",
-      "size_bytes": 5117
+      "sha256": "144deba24a9849f3beaf81fe96426d34f18169f26b59cb71f75fec719fb4114c",
+      "size_bytes": 1402
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "c9f051b0892c89d283cdf9a76ef961376318dc996ae7ad0d7d1eae2566daaa20",
+      "size_bytes": 4445
     },
     {
       "path": "docs/data_downloads.md",
-      "sha256": "dec8355675c0f3c92e9c293b8c0452c0055adc2a81043a6a971634d3a4332976",
-      "size_bytes": 5962
+      "sha256": "fcd0c36070b442fdb3ba149659278c3d13a6abe399bf6d675c8d8a92f05ac12e",
+      "size_bytes": 5628
     },
     {
       "path": "docs/data_rights.md",
-      "sha256": "d08ea3fd2fe47f992ae5b1352d9c2d97a365365bb77f334d8fdd0251ecf9ca6c",
-      "size_bytes": 2944
+      "sha256": "d3ed610b1d1b1434dc0f3ffeab8980cbca13e52ced34ab7e01aecb9472c5f47f",
+      "size_bytes": 2833
     },
     {
       "path": "docs/input_locations.csv",
@@ -71,6 +76,16 @@
       "path": "docs/staging_checks.json",
       "sha256": "a3b210c8e2a9a2d1c559b10b9506c641caba52f8b71ec76b533e964ed9898bf0",
       "size_bytes": 1611
+    },
+    {
+      "path": "docs/supplement/README.md",
+      "sha256": "a7ca2b167aafb17ed504cb050c245ce6df28113cd5170e5b419e9d8abd50c939",
+      "size_bytes": 514
+    },
+    {
+      "path": "docs/supplement/selecting_C.md",
+      "sha256": "7054b7a9848006c0c2938995cc7c9390ad9eadc4b507cfb51953d070e7556ce5",
+      "size_bytes": 4316
     },
     {
       "path": "docs/verification.md",

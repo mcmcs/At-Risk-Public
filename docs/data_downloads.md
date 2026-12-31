@@ -1,11 +1,8 @@
 # Data downloads and frozen snapshots
 
-The paper uses 308 input files. The public edition contains none of those
-files; the downloader installs them locally. The manifest also documents an unused
-ADS file, which is not needed and is not downloaded. Data rights and access
-conditions are described in [data_rights.md](data_rights.md).
-The separately retained confidential journal edition includes the inputs and
-does not need downloads. The final submission packet uses the public edition.
+The [replication guide](README.md) explains how to download and verify all
+308 required inputs. The manifest also lists an unused ADS file, which the
+downloader skips. See [Data rights and access](data_rights.md) for terms of use.
 
 ## Exact sources
 
@@ -34,7 +31,7 @@ different pickle serialization only when those dates and values match exactly.
 
 ## Download and check
 
-Follow the installation and download commands in the root README.
+Follow the setup and download commands in the [replication guide](README.md).
 The downloader keeps provider archives under `downloads/` and writes exact
 inputs to the `public_path` entries in `program_v04/data/manifest.csv`.
 It writes a successful acquisition record to `download_report.json`.
@@ -47,14 +44,8 @@ Archive checksums in `public_sources.json` identify the October verification
 downloads. Provider archives may gain extra members, so the required member
 checksums determine whether the paper's inputs still match.
 
-All commands below are run from the replication folder containing `scripts/`
-and `program_v04/`. In the final submission packet, first run:
-
-```bash
-cd submission_package_final/replication
-```
-
-The downloaded inputs belong at these locations, relative to that folder:
+Run the commands below from the repository root, which contains `scripts/`
+and `program_v04/`. The input paths are relative to that directory.
 
 | Input | Destination | Count |
 | --- | --- | ---: |
@@ -67,7 +58,7 @@ For example, archive member `FRED-MD_2024m03.csv` must be copied to
 `program_v04/data/raw/fred_md/vintages/2024-03.csv`. The complete
 [input_locations.csv](input_locations.csv) joins the source URL, archive
 member, destination, date bounds, and checksum for all 308 inputs. Its paths
-are relative to this replication folder; the manifest's `public_path` entries
+are relative to the repository root. The manifest’s `public_path` entries
 are relative to `program_v04/`.
 
 The recommended manual-download route is to save the two official ZIPs as

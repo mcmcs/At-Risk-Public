@@ -33,17 +33,14 @@ no login, API key, application, or payment. Allow several minutes for roughly
 process built into this package. Any permission needed for additional uses
 must be obtained separately from the relevant rights holder.
 
-Use [data_downloads.md](data_downloads.md) for exact vintages, sample bounds,
-installation commands, manual placement, and checks. Public availability can
+See the [replication guide](README.md) for setup and [data downloads](data_downloads.md)
+for exact vintages, sample bounds, manual placement, and checks. Public availability can
 change. If a provider removes or alters a required file, stop and contact
 Minchul Shin at visiblehand@gmail.com. Do not replace historical vintages
 with current data or alter a checksum. The authors cannot promise temporary
 redistribution of provider data without the necessary permission.
 
-## Journal reproducibility review
-
-This note documents the data omission and provider acquisition route.
-The journal's reproducibility check remains pending.
+## Intermediate results
 
 Empirical intermediate panels are also omitted. They are recreated by the
 full workflow; [intermediate_data.md](intermediate_data.md) identifies their
